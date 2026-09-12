@@ -1,0 +1,5 @@
+{
+  "summary": "Armored Sitemap Spider utilizing curl_cffi to spoof browser TLS and HTTP/2 fingerprints, bypassing WAFs like Cloudflare.",
+  "updatedAt": "2026-09-11T20:35:36.356258700Z",
+  "userFacing": true
+}

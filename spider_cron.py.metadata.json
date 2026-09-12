@@ -1,0 +1,5 @@
+{
+  "summary": "Python script implementing the autonomous Spider loop. Enforces HTTP Conditional Headers (ETag/Last-Modified) to prevent XML bandwidth waste, Temporal Jitter to evade behavioral WAFs, and DOM Canary checks to detect silent failures.",
+  "updatedAt": "2026-09-12T01:44:16.563538500Z",
+  "userFacing": true
+}

@@ -1,0 +1,5 @@
+{
+  "summary": "Python script enacting the Arbitrage Plan: querying the Internet Archive CDX API for historical snapshots and extracting JSON-LD SEO payloads from HTML.",
+  "updatedAt": "2026-09-11T21:40:19.734318800Z",
+  "userFacing": true
+}

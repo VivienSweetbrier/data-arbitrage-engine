@@ -1,0 +1,5 @@
+{
+  "summary": "Python script to bootstrap the seed database by extracting authors directly from Wikidata via SPARQL, bypassing HTML scraping completely.",
+  "updatedAt": "2026-09-11T20:25:23.550360300Z",
+  "userFacing": true
+}

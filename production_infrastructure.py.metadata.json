@@ -1,0 +1,5 @@
+{
+  "summary": "Production-grade Python module deploying the hardened PostgreSQL schema (with Upsert logic) and the S3 Batch Manager (with deterministic mathematical pathing and atomic execution order).",
+  "updatedAt": "2026-09-12T01:07:03.441802300Z",
+  "userFacing": true
+}

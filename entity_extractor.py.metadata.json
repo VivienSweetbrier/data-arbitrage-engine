@@ -1,0 +1,5 @@
+{
+  "summary": "Python script for Phase 2 Entity Extraction, integrating local Llama 3 (via Ollama) and Instructor to enforce strict Pydantic JSON schemas.",
+  "updatedAt": "2026-09-12T01:29:43.639570400Z",
+  "userFacing": true
+}

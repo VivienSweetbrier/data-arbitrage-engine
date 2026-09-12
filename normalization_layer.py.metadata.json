@@ -1,0 +1,5 @@
+{
+  "summary": "Python module containing the PostgreSQL DDL for pgvector semantic normalization, Alias Tables, and the Quarantine Queue, alongside the Python logic to execute it.",
+  "updatedAt": "2026-09-12T01:36:22.384638600Z",
+  "userFacing": true
+}

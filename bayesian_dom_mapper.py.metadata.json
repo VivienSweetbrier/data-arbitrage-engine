@@ -1,0 +1,5 @@
+{
+  "summary": "A complete Python blueprint for a Bayesian DOM-mapping extraction pipeline, including Pydantic schema definitions, a Bayesian updating engine using scipy, and a mock DOM exploration loop.",
+  "updatedAt": "2026-09-11T20:10:58.079486200Z",
+  "userFacing": true
+}

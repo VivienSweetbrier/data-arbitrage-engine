@@ -1,0 +1,202 @@
+[
+    {
+        "domain": "https://theparisreview.org",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": false
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.poetryfoundation.org",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://granta.com",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://agnionline.bu.edu",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": false
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://thesunmagazine.org",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://nplusonemag.com",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": false
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://bombmagazine.org",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.guernicamag.com",
+        "strategy": "rss_firehose",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": true,
+            "sitemap": false
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://kenyonreview.org",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://thegeorgiareview.com",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.mcsweeneys.net",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": false
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.vqronline.org",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.pshares.org",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://theoffingmag.com",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://electricliterature.com",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://lithub.com",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://therumpus.net",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": false,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.asymptotejournal.com",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": false
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://one-story.com",
+        "strategy": "wp_rest_api",
+        "endpoints": {
+            "wp_json": true,
+            "rss_feed": true,
+            "sitemap": true
+        },
+        "status": "profiled"
+    },
+    {
+        "domain": "https://www.narrativemagazine.com",
+        "strategy": "bayesian_dom",
+        "endpoints": {
+            "wp_json": false,
+            "rss_feed": false,
+            "sitemap": true
+        },
+        "status": "profiled"
+    }
+]

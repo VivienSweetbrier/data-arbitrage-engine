@@ -1,0 +1,5 @@
+{
+  "summary": "Python script for Stage 4: Extraction. Iterates over the raw HTML Data Lake, applying the JSON-LD Trojan Horse and Bayesian DOM matching to extract LitMag pieces into the strict Pydantic ontology.",
+  "updatedAt": "2026-09-11T23:20:15.777573700Z",
+  "userFacing": true
+}

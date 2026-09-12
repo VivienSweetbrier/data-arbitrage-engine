@@ -1,0 +1,5 @@
+{
+  "summary": "Python implementation of the Data Extraction Harness, featuring an async crawler with domain-level rate limiting, and a SQLite data lake for caching raw HTML.",
+  "updatedAt": "2026-09-11T20:14:57.383197100Z",
+  "userFacing": true
+}

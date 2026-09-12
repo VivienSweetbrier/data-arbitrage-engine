@@ -1,0 +1,5 @@
+{
+  "summary": "Python script executing Stage 3: Data Ingestion. It uses curl_cffi and asyncio to safely download all 731 URLs into a local SQLite data lake.",
+  "updatedAt": "2026-09-11T22:16:00.217501Z",
+  "userFacing": true
+}

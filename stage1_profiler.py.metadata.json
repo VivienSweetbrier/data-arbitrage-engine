@@ -1,0 +1,5 @@
+{
+  "summary": "Python script to asynchronously profile 20 literary magazines, identifying their CMS architectures (WordPress REST, RSS, Sitemaps) to determine which Arbitrage Exploit to apply to each.",
+  "updatedAt": "2026-09-11T21:59:24.178398200Z",
+  "userFacing": true
+}
