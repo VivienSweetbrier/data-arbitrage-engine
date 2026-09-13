@@ -1,0 +1,11 @@
+# Large data files - do not commit
+*.sqlite
+*.db
+*.sqlite3
+*.parquet
+*.csv
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
