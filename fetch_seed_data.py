@@ -2,7 +2,29 @@ import requests
 import sqlite3
 import json
 import os
+import re
 import sys
+
+_WIKIDATA_QID_RE = re.compile(r"Q\d+")
+
+
+def is_valid_author_label(label) -> bool:
+    """
+    Returns True for real human author labels while rejecting untranslated
+    Wikidata Q-IDs (e.g. 'Q12345') and URI strings, preserving legitimate
+    names starting with 'Q' (e.g. 'Quentin Crisp', 'Qiu Miaojin').
+    """
+    if not label or not isinstance(label, str):
+        return False
+    cleaned = label.strip()
+    if not cleaned:
+        return False
+    if _WIKIDATA_QID_RE.fullmatch(cleaned):
+        return False
+    if "http" in cleaned.lower():
+        return False
+    return True
+
 
 def fetch_wikidata_authors(limit=20000):
     """
@@ -38,9 +60,9 @@ def fetch_wikidata_authors(limit=20000):
     authors = set()
     for item in data['results']['bindings']:
         label = item.get('authorLabel', {}).get('value')
-        # Filter out empty or un-translated Q-IDs
-        if label and not label.startswith('Q') and 'http' not in label:
-            authors.add(label)
+        # Filter out empty values, URI strings, and untranslated Wikidata Q-IDs (Q12345)
+        if is_valid_author_label(label):
+            authors.add(label.strip())
             
     return list(authors)
 
