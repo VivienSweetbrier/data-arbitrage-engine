@@ -45,3 +45,7 @@ Prevents database fragmentation (e.g., extracting "NYU" vs "New York University"
 Traditional data extraction pipelines route raw HTML directly to OpenAI, resulting in massive token fees, hallucinated entities, and fragmented databases. 
 
 By pushing the extraction logic down into mathematical priors and local semantic vectors, this architecture allows a company to process millions of unstructured competitor documents, market intelligence reports, or academic repositories asynchronously, deterministically, and for free.
+
+## License
+
+This program is free software: you can redistribute it and/or modify it under the terms of the **GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version**. See [`LICENSE`](./LICENSE) for the full text.
